@@ -18,7 +18,7 @@
 
      进行ICP匹配，参数返回匹配后的源点云。产生的数据格式为[x, y, z]，即点云的三维坐标。
 
-     ![](D:\learn files\2th master year\meeting\ICP原理_素材\输入输出.png)
+     ![](https://github.com/TJ-IPLab/Lidar-related-algorithm/blob/main/img/%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA.png)
 
    + 【可选输入】`void setMaximumIterations(int nr_iterations)`
 
@@ -46,7 +46,7 @@
 
 ## 算法计算流程
 
-![](D:\learn files\2th master year\meeting\ICP原理_素材\基本流程.png)
+![](https://github.com/TJ-IPLab/Lidar-related-algorithm/blob/main/img/%E5%9F%BA%E6%9C%AC%E6%B5%81%E7%A8%8B.png)
 
 **todo：KD树的建立算法流程。**
 
@@ -149,4 +149,4 @@ ICP 算法基于最小二乘法进行迭代计算，使得误差平方和达到�
 
 ## 样例效果展示
 
-![](D:\learn files\2th master year\meeting\ICP原理_素材\test3\icp.gif)
+![](https://github.com/TJ-IPLab/Lidar-related-algorithm/blob/main/img/icp.gif)
